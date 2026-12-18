@@ -1,3 +1,4 @@
+<img width="299" height="450" alt="Screenshot 2026-12-18 3 14 18 PM" src="https://github.com/user-attachments/assets/95f6f404-d10d-4e3f-a747-71b44d3efcaf" />
 # Turn-Based Battle Game (C++)
 
 A console-based turn-based RPG battle simulator built in C++, featuring a custom ANSI-colored player stats card and risk-versus-reward combat mechanics.
