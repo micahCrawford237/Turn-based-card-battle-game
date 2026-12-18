@@ -9,7 +9,7 @@ A console-based turn-based RPG battle simulator built in C++, featuring a custom
 - **Risk-vs-Reward Moveset:**
   - **Discharge:** Guaranteed 200 DMG hit at the cost of 50 self-inflicted recoil HP.
   - **Thunder Crash:** High-risk, high-reward attack dealing 350 DMG with a 50% hit probability.
-- **Enemy AI Turn:** Automated enemy counter-turn featuring a 65% chance to land a 190 DMG Hyper Beam.
+- **Enemy AI Turn:** Automated enemy counter-turn featuring a 65% chance to land a 235 DMG Hyper Beam.
 
 ## How to Run
 1. Download `card.cpp` from this repository.
