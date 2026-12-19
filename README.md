@@ -17,4 +17,8 @@ A console-based turn-based RPG battle simulator built in C++, featuring a custom
    ```bash
    g++ main.cpp -o battle-game
 
+## My Experience
+When I was making this game I was really fascinated by all the cool different things i could do. Making this taught me if and else loops and to always triple check my code to avoid simple errors like ; at end of sentences. Overall it was a really fun first project to make and I was surprised I could make so much with so little knowledge.
+
+
 Have fun playing!
